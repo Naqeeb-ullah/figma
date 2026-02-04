@@ -1,0 +1,8 @@
+{
+  "name": "Vision UI Community Showcase",
+  "description": "A high-fidelity recreation of the Figma Community product page for Vision UI Dashboard React, featuring a dark theme, interactive comments, and a Gemini-powered UI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
